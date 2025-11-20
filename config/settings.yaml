@@ -1,0 +1,8 @@
+paths:
+  raw_dataset: data/raw/Observa_dataset_startup-ciencia-2021-2025.csv
+  processed_dir: data/processed
+  metadata_file: data/processed/etl_metadata.json
+outputs:
+  clean_projects_csv: data/processed/projects_clean.csv
+  clean_projects_parquet: data/processed/projects_clean.parquet
+  funding_summary_csv: data/processed/funding_summary.csv

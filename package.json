@@ -1,0 +1,16 @@
+{
+  "name": "montos-startup-ciencia-ano",
+  "version": "1.0.0",
+  "description": "This repository contains a reproducible ETL pipeline that cleans the Observa Startup Ciencia 2021-2025 dataset and produces analysis-ready tables plus summary aggregates.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

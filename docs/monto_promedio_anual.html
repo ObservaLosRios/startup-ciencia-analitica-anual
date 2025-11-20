@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Monto promedio solicitado por año</title>
+    <style>
+        :root {
+            font-family: "Inter", "Space Grotesk", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #f6f8ff;
+            color: #0f172a;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: radial-gradient(circle at top right, #eef2ff 0%, #ffffff 60%);
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 56px 24px 72px;
+        }
+
+        .chart-wrapper {
+            background: #ffffff;
+            border-radius: 28px;
+            padding: 32px 32px 20px;
+            box-shadow: 0 25px 35px rgba(15, 23, 42, 0.12);
+            border: 1px solid #e2e8f0;
+        }
+
+        #container {
+            min-height: 440px;
+        }
+
+        @media (max-width: 768px) {
+            .chart-wrapper {
+                padding: 24px 20px 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section class="chart-wrapper">
+            <div id="container" role="img" aria-label="Monto promedio solicitado por año"></div>
+        </section>
+    </main>
+
+    <script src="https://code.highcharts.com/highcharts.js"></script>
+    <script>
+        Highcharts.setOptions({
+            lang: {
+                decimalPoint: ',',
+                thousandsSep: '.',
+                contextButtonTitle: 'Exportar gráfico'
+            }
+        });
+
+        const AVG_AMOUNT_SERIES = [{
+            name: 'Monto promedio',
+            data: [115067.4, 114912.4, 124982.1, 124691.2, 129711.1]
+        }];
+
+        Highcharts.chart('container', {
+            chart: {
+                backgroundColor: 'transparent'
+            },
+            title: {
+                text: 'Monto promedio solicitado por año',
+                align: 'left'
+            },
+            subtitle: {
+                text: 'Fuente: Observa dataset Startup Ciencia 2021-2025',
+                align: 'left'
+            },
+            yAxis: {
+                title: {
+                    text: 'Monto promedio (M$ CLP)'
+                }
+            },
+            xAxis: {
+                categories: ['2021', '2022', '2023', '2024', '2025'],
+                accessibility: {
+                    rangeDescription: 'Años 2021 a 2025'
+                }
+            },
+            legend: {
+                layout: 'vertical',
+                align: 'right',
+                verticalAlign: 'middle'
+            },
+            plotOptions: {
+                series: {
+                    label: {
+                        connectorAllowed: false
+                    },
+                    marker: {
+                        radius: 5,
+                        symbol: 'circle'
+                    }
+                }
+            },
+            tooltip: {
+                headerFormat: '<span style="font-size: 13px">Año {point.key}</span><br/>',
+                pointFormatter: function () {
+                    const formatted = Highcharts.numberFormat(this.y, 0, ',', '.');
+                    return `<span style="color:${this.color}">●</span> ${this.series.name}: <b>${formatted} M$</b><br/>`;
+                },
+                useHTML: true
+            },
+            series: AVG_AMOUNT_SERIES,
+            responsive: {
+                rules: [{
+                    condition: {
+                        maxWidth: 600
+                    },
+                    chartOptions: {
+                        legend: {
+                            layout: 'horizontal',
+                            align: 'center',
+                            verticalAlign: 'bottom'
+                        }
+                    }
+                }]
+            },
+            credits: {
+                enabled: false
+            }
+        });
+    </script>
+</body>
+</html>

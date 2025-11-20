@@ -1,0 +1,341 @@
+year,project_code,project_title,duration_months,amount_mclp,funding_source
+2021,SUC210066,Roadspatial: monitoreo de condición de infraestructura crítica en autopistas urbanas en el contexto de smart cities,12,119400.0,Unknown
+2021,SUC210081,"Ehive: herramienta tecnológica para la gestión de infraestructura de carga en base a integración de monitoreo telemático, ML y blockchain",12,119400.0,Unknown
+2021,SUC210039,Cámara autónoma para cirugía robótica basada en IA (autopilot camera),12,120000.0,Unknown
+2021,SUC210023,Sistema de producción semi-continuo de nanotubos de carbono con energía solar,12,119830.0,Unknown
+2021,SUC210116,Katharos: tecnología innovadora de desinfección sostenible,12,119500.0,Unknown
+2021,SUC210008,Desarrollo y comercialización de tecnología para almacenaje de energía eléctrica utilizando baterías heterogéneas de segunda vida,12,119995.0,Unknown
+2021,SUC210105,Superabsorbentes naturales aerogel a partir de hidrocoloides de macroalgas,12,106960.0,Unknown
+2021,SUC210067,"Celltech4u: the future is now, make it count",12,120000.0,Unknown
+2021,SUC210041,Sistema IoT de robótica submarina inteligente para acuicultura,12,119410.0,Unknown
+2021,SUC210093,Photio: aditivo descontaminante para pinturas y asfalto,12,118915.0,Unknown
+2021,SUC210063,Recubrimiento anticorrosivo autosanable multicapa,12,120000.0,Unknown
+2021,SUC210009,Validación de vías de señalización celular para línea dermocosmética,12,119961.0,Unknown
+2021,SUC210119,Sistema autónomo para seguimiento de pacientes con disfunciones musculoesqueléticas,12,119977.0,Unknown
+2021,SUC210022,Dispositivo tecnológico para rehabilitación kinésica y cognitiva,12,120000.0,Unknown
+2021,SUC210017,Desalador térmico con concentración solar,12,120000.0,Unknown
+2021,SUC210026,Obtención sustentable de coadyuvantes del quillay,12,119497.0,Unknown
+2021,SUC210112,Kitai: detección de contaminantes en agua,12,120000.0,Unknown
+2021,SUC210088,Retina RX: sistema de diagnóstico radiológico con IA,12,109870.0,Unknown
+2021,SUC210030,"Gea.ai: módulo geometalúrgico basado en IA, geoestadística y data science",12,99676.0,Unknown
+2021,SUC210122,AINWATER – La inteligencia del agua,12,120000.0,Unknown
+2021,SUC210087,Plataforma tecnológica de mejoramiento genético de trigos,12,120000.0,Unknown
+2021,SUC210025,Biofiltros FDM para depuración de aguas en acuicultura,12,103823.0,Unknown
+2021,SUC210050,Low cost cytometry system,12,84760.0,Unknown
+2021,SUC210029,Nuevas bebidas fermentadas mediante soporte predictivo multi-ómico,12,119900.0,Unknown
+2021,SUC210004,Chaski: sistema bio-wearable de monitoreo respiratorio,12,120000.0,Unknown
+2021,SUC210114,Interface tracker online para minería,12,119970.0,Unknown
+2021,SUC210031,Abma: advanced bio-motion analysis,12,119100.0,Unknown
+2021,SUC210005,Plataforma flotante para ERNC eólica,12,105170.0,Unknown
+2021,SUC210083,Test rápido para diarrea viral bovina,12,119986.0,Unknown
+2021,SUC210015,Superabsorbente natural aerogel basado en macroalgas,12,106960.0,Unknown
+2021,SUC210019,Ingrediente alimentario funcional desde levaduras,12,120000.0,Unknown
+2021,SUC210042,Métodos biofísicos para calibración óptica y riesgo costero,12,120000.0,Unknown
+2021,SUC210060,Aisot: IA para diagnóstico auditivo,12,120000.0,Unknown
+2021,SUC210007,Máquina semiautomatizada para reciclaje de paneles fotovoltaicos,12,119920.0,Unknown
+2021,SUC210016,Peroxinitrito como agente inactivante para vacunas,12,120000.0,Unknown
+2021,SUC210032,Hamburguesas cárnicas alternativas basadas en legumbres,12,119996.0,Unknown
+2021,SUC210110,Vertex: vidrio antimicrobiano de nueva generación,12,119937.0,Unknown
+2021,SUC210121,Upcycle de poliéster a gran escala,12,119960.0,Unknown
+2021,SUC210080,Sistema de reciclado de baterías de litio,12,98985.0,Unknown
+2021,SUC210111,Ecosistema luftbio,12,117624.0,Unknown
+2021,SUC210046,Woodflow: manufactura avanzada en materiales,12,119935.0,Unknown
+2021,SUC210012,PnX3: tratamiento para dolor crónico,12,106960.0,Unknown
+2021,SUC210079,Biofertilizantes micorrícicos para fruticultura,12,119988.0,Unknown
+2021,SUC210044,Sistema avanzado de control de riesgo vial,12,92670.0,Unknown
+2021,SUC210108,Aditivo dietario funcional para bienestar de salmónidos,12,90000.0,Unknown
+2022,SUC220003,GeoBee: tecnología para posicionamiento de zonas de trabajo complejas,12,119684.0,Unknown
+2022,SUC220004,D4 – Plataforma Digital para Gestión de Energía Renovable Distribuida,12,119090.0,Unknown
+2022,SUC220005,LIVERecovery: máquina inteligente para preservación de hígados,12,119850.0,Unknown
+2022,SUC220006,CODI – Implante de cuerpos cavernosos para disfunción eréctil,12,120000.0,Unknown
+2022,SUC220012,Modelos de variedades/marca en ciruelas para exportación,12,104780.0,Unknown
+2022,SUC220014,Asesor Virtual de Mantenimiento,12,120000.0,Unknown
+2022,SUC220020,SpectralEye: sensaje multispectral con IA,12,117600.0,Unknown
+2022,SUC220022,Fórmula fermentadora con levaduras nativas para vinos,12,120000.0,Unknown
+2022,SUC220026,Material biodegradable a base de residuos lignocelulósicos,12,119588.0,Unknown
+2022,SUC220029,Kit molecular para determinación de origen botánico en mieles,12,60000.0,Unknown
+2022,SUC220031,Software ML para predicción de recursos minerales,12,120000.0,Unknown
+2022,SUC220032,Ambiometrics: validación de análisis de contaminantes,12,120000.0,Unknown
+2022,SUC220035,Colorantes proteicos sustentables,12,120000.0,Unknown
+2022,SUC220039,Validación de modulador genético para papas,12,114324.0,Unknown
+2022,SUC220040,Nueva generación de materiales compuestos para telecomunicaciones,12,119500.0,Unknown
+2022,SUC220041,BindBot: chatbots con IA,12,120000.0,Unknown
+2022,SUC220043,AI Journey – Dataconnexion,12,107773.0,Unknown
+2022,SUC220044,Sistema marítimo de transporte de peces vivos,12,119647.0,Unknown
+2022,SUC220045,PredictiveLab: fallas industriales con IA,12,118800.0,Unknown
+2022,SUC220048,Prototipado IoT de bajo costo,12,119304.0,Unknown
+2022,SUC220052,Sistema de vigilancia en enjambre para condominios,12,119930.0,Unknown
+2022,SUC220054,Plataforma web e IA para agroindustria,12,119744.0,Unknown
+2022,SUC220058,CMSonic: gestión de residuos irreciclables,12,78150.0,Unknown
+2022,SUC220060,QUIDA: sistema de cuidado inteligente,12,96630.0,Unknown
+2022,SUC220064,Desinfectante terpénico intrahospitalario,12,120000.0,Unknown
+2022,SUC220066,Terapia celular CAR-T autóloga,12,119964.0,Unknown
+2022,SUC220067,Lípidomics: lípidos nutracéuticos,12,120000.0,Unknown
+2022,SUC220069,Lavador de gases capilar rotatorio,12,120000.0,Unknown
+2022,SUC220070,Hospital Monitoring Center data-driven,12,119752.0,Unknown
+2022,SUC220072,Tecnologías para prevención de incendios forestales,12,120000.0,Unknown
+2022,SUC220073,Recuperación hídrica basada en multi-ómicos,12,117350.0,Unknown
+2022,SUC220075,Validación técnica y comercial de MDEyeCare,12,98210.0,Unknown
+2022,SUC220076,Crioprotect: biofortificante agrícola antártico,12,109080.0,Unknown
+2022,SUC220077,Tecnología acústica marina offshore,12,119993.0,Unknown
+2022,SUC220079,IA MAIA y estrategia comercial,12,118980.0,Unknown
+2022,SUC220080,Quemadores para fundición,12,108260.0,Unknown
+2022,SUC220081,SaaS con seguridad cuántica y 5G para agricultura,12,120000.0,Unknown
+2022,SUC220083,Sistema de Monitoreo Oceánico Ambiental SIMOA,12,120000.0,Unknown
+2022,SUC220086,Tecnología nacional para abatimiento de arsénico,12,119560.0,Unknown
+2022,SUC220089,Biosensor rápido para Salmonella y Listeria,12,120000.0,Unknown
+2022,SUC220091,Estrategia Endomix para control agrícola,12,119535.0,Unknown
+2022,SUC220094,Kronobiotic – higiene del sueño,12,120000.0,Unknown
+2022,SUC220095,Concentradores solares en fibra de carbono,12,113513.0,Unknown
+2022,SUC220096,MicrobeSkin: test de biomarcadores,12,120000.0,Unknown
+2022,SUC220097,Sweet Protein+: sustituto funcional del azúcar,12,120000.0,Unknown
+2022,SUC220098,Netfruit: clasificación de frutas con visión artificial,12,118994.0,Unknown
+2022,SUC220102,Foot Monitor para pie diabético,12,80253.0,Unknown
+2022,SUC220105,Saborizantes naturales con green solvents,12,119875.0,Unknown
+2022,SUC220106,Plataforma blockchain para trazabilidad energética,12,111245.0,Unknown
+2022,SUC220108,Validación de aditivo funcional para salmones,12,90000.0,Unknown
+2022,SUC220110,CheX: almacenamiento energético,12,118360.0,Unknown
+2022,SUC220115,NonaPlant: diagnóstico molecular,12,120000.0,Unknown
+2022,SUC220116,Sistema de medición de peso forestal con IA,12,120000.0,Unknown
+2022,SUC220121,Plataforma de detección de anticuerpos neutralizantes SARS-CoV-2,12,101400.0,Unknown
+2022,SUC220122,CRISPR Toolkit para edición genética,12,119520.0,Unknown
+2022,SUC220123,Monitoreo agrícola de alta resolución,12,120000.0,Unknown
+2022,SUC220124,Optimización de biosíntesis de hemo y mioglobina recombinante,12,120000.0,Unknown
+2022,SUC220125,Implementación de laboratorio GMP para vacunas,12,120000.0,Unknown
+2022,SUC220126,Tele-rehabilitación autónoma para hombro y rodilla,12,119970.0,Unknown
+2022,SUC220128,Sistema predictivo para adherencia en hipertensión,12,118500.0,Unknown
+2022,SUC220131,Agfafex: biodesinfectante natural,12,120000.0,Unknown
+2022,SUC220135,Planta de pellet para purín bovino,12,118113.0,Unknown
+2022,SUC220141,Resistex: dispositivos de acopio termoplásticos,12,119570.0,Unknown
+2022,SUC220143,Ingredientes funcionales alimentarios,12,120000.0,Unknown
+2023,SUC230149,Atacama biomaterials: manufactura de material celulósico en Chile,12,126999.0,Unknown
+2023,SUC230236,Desarrollo de software basado en IA para diseño de harinas de insecto,12,126966.0,Unknown
+2023,SUC230120,Validación plataforma biotecnológica para adyuvante QS-21,12,126662.0,Unknown
+2023,SUC230036,islidesrc: herramientas de software interactivas para educación,12,126750.0,Unknown
+2023,SUC230059,KORSAR: sistema automatizado para inspección de aerogeneradores,12,127000.0,Unknown
+2023,SUC230126,Sistema para estimar probabilidad e impacto de incendios forestales,12,127000.0,Unknown
+2023,SUC230130,PIMUN: dispositivo médico para prevención de apneas del prematuro,12,127000.0,Unknown
+2023,SUC230235,Sweet Pep+: sustituto de edulcorantes y azúcar,12,127000.0,Unknown
+2023,SUC230099,Escalamiento plataforma de materiales nanoestructurados,12,127000.0,Unknown
+2023,SUC230135,GEIST ARI (AI para gestión predictiva),12,126920.0,Unknown
+2023,SUC230201,Logsmart: plataforma colaborativa logística,12,127000.0,Unknown
+2023,SUC230056,Producción de nanocompuestos para minería,12,127000.0,Unknown
+2023,SUC230136,Sistema dinámico para evaluación de deserción escolar,12,126920.0,Unknown
+2023,SUC230053,Power Intelligence: optimización energética industrial,12,113882.0,Unknown
+2023,SUC230198,Herramientas para optimización agropecuaria,12,126900.0,Unknown
+2023,SUC230050,Viruscope: identificación de virus agrícolas,12,114269.0,Unknown
+2023,SUC230139,Neuren: plataforma SaaS de predicción de riesgo inmobiliario,12,127000.0,Unknown
+2023,SUC230204,Water Digger: minería de agua desde relaves,12,126903.0,Unknown
+2023,SUC230078,Predicción de soiling en plantas fotovoltaicas,12,126900.0,Unknown
+2023,SUC230218,Desinfectante con nanopartículas de cobre,12,126990.0,Unknown
+2023,SUC230009,Chaski: sistema wearable para deporte,12,127000.0,Unknown
+2023,SUC230199,Theodora AI – mitigación de sesgos en textos,12,126685.0,Unknown
+2023,SUC230110,Gerico: optimización de recuperación de cobre,12,126857.0,Unknown
+2023,SUC230129,Sistema avanzado de control de riesgo vial SATCAP 2.0,12,126951.0,Unknown
+2023,SUC230211,Sistema industrial optimizado de cultivos de mosca soldado negro,12,126508.0,Unknown
+2023,SUC230224,Sistema guiado para inserción de implantes dentales,12,126923.0,Unknown
+2023,SUC230178,Gregor-AI: fenotipado con IA en frutales,12,106591.0,Unknown
+2023,SUC230168,Helióstatos livianos con CFRP,12,125682.0,Unknown
+2023,SUC230185,CleanWater®: agente potabilizador,12,127000.0,Unknown
+2023,SUC230013,Smartserum: cost-effective culture medium,12,126957.0,Unknown
+2023,SUC230027,Neuralsun: plataforma PV + almacenamiento,12,126370.0,Unknown
+2023,SUC230051,SensaFeet 2.0: IA para úlceras del pie diabético,12,127000.0,Unknown
+2023,SUC230089,Oftuku Plusy: predicción de pluma de contaminantes,12,127000.0,Unknown
+2023,SUC230141,Optimización identificación de mitílidos,12,111793.0,Unknown
+2023,SUC230064,Plataforma vegetal para vacunas recombinantes,12,127000.0,Unknown
+2023,SUC230117,Materiales MOFs para dispositivos ópticos,12,126800.0,Unknown
+2023,SUC230194,Monitoreo indirecto de infraestructura con ML,12,126748.0,Unknown
+2023,SUC230148,Filtrado Reché para vinificación,12,124227.0,Unknown
+2023,SUC230193,Revenue by Perceptron (revenue management),12,119198.0,Unknown
+2023,SUC230086,Aditivo dietario Inmuolive,12,127000.0,Unknown
+2023,SUC230142,Cuantificador de pérdidas por soiling,12,126972.0,Unknown
+2023,SUC230072,Bioproducto basado en biofilms microbianos,12,126981.0,Unknown
+2023,SUC230100,Biosensores point-of-care E. coli + Listeria,12,127000.0,Unknown
+2023,SUC230174,Plataforma V2G para recarga inteligente,12,126910.0,Unknown
+2023,SUC230121,Escalamiento ingrediente alimentario funcional,12,127000.0,Unknown
+2023,SUC230181,COSMOS DFM: dynamic fleet management,12,126821.0,Unknown
+2023,SUC230094,Sistema optoelectrónico para reactores de fusión,12,127000.0,Unknown
+2023,SUC230106,AIM-S: monitoreo de condición con IA,12,125996.0,Unknown
+2023,SUC230108,Reconocimiento geológico mediante redes neuronales,12,123242.0,Unknown
+2023,SUC230154,Dipping terpénico para vacas lecheras,12,127000.0,Unknown
+2023,SUC230186,SafetyMind: monitoreo de riesgo laboral con IA,12,127000.0,Unknown
+2023,SUC230196,Ciencia de datos para mercado foodservice,12,126919.0,Unknown
+2023,SUC230030,Biotafert: biofertilizante innovador,12,93747.0,Unknown
+2023,SUC230076,Prototipaje flotación para eólica modular,12,125600.0,Unknown
+2023,SUC230208,Innovagreen: matrices alimentarias sustentables,12,117655.0,Unknown
+2023,SUC230044,Generador cuántico de números aleatorios,12,127000.0,Unknown
+2023,SUC230112,Eón: IA para generación procedural,12,126478.0,Unknown
+2023,SUC230131,Eleminerals: análisis químico-mineralógico,12,127000.0,Unknown
+2023,SUC230096,Plataforma para gestión geoambiental en salmones,12,126959.0,Unknown
+2023,SUC230023,Sistema MCA para medición cognitivo-motora,12,124329.0,Unknown
+2023,SUC230035,Sistema de apoyo clínico y análisis epidemiológico,12,126760.0,Unknown
+2023,SUC230054,TAKE: dispensador de medicamentos inteligente,12,127000.0,Unknown
+2023,SUC230003,AquaAnalyztm: producción de biomasa algal,12,126973.0,Unknown
+2023,SUC230008,Geomal scoring,12,125144.0,Unknown
+2023,SUC230022,Actualización módulo científico-tecnológico SIPROL,12,127000.0,Unknown
+2024,SUC240054,BirdSpatial: sistema multisenorial e IA para conservación de fauna avícola en parques eólicos,12,101560.0,FICYT
+2024,SUC240035,Optimización ambiental de plantas desaladoras mediante desaturación y revalorización de salmueras,12,129909.0,DPS
+2024,SUC240123,Tech Harvest: sistema inteligente para determinar momento óptimo de cosecha en vides,12,128328.0,DPS
+2024,SUC240043,Plataforma para producción de proteínas recombinantes para acuicultura,12,129873.0,DPS
+2024,SUC240114,Winetech: determinación de astringencia para sector vitivinícola,12,130000.0,FICYT
+2024,SUC240090,Simulación geoestadística de leyes basada en cloud computing,12,130000.0,FICYT
+2024,SUC240062,Biofiltración YAKU para remoción de contaminantes,12,127000.0,FICYT
+2024,SUC240079,Termoblue: colorante azul termoestable,12,130000.0,FICYT
+2024,SUC240021,Biomaterial compostable a partir de residuos agroindustriales,12,129999.0,FICYT
+2024,SUC240013,Beeing: genética aplicada para apicultura,12,93105.0,FICYT
+2024,SUC240128,APIS: IA para optimización de generación distribuida,12,130000.0,DPS
+2024,SUC240026,Materiales compuestos avanzados para telecomunicaciones,12,129850.0,FICYT
+2024,SUC240164,QUIDA: sistema de cuidado inteligente,12,129987.0,FICYT
+2024,SUC240046,ADA: plataforma no-code para GovTech,12,130000.0,FICYT
+2024,SUC240189,Optimización de sensor portátil para riego,12,129982.0,FICYT
+2024,SUC240051,ÁrbolesQueHablan: monitoreo de captura de carbono,12,129740.0,FICYT
+2024,SUC240209,IA para dosificación de químicos en tratamiento de agua,12,130000.0,FICYT
+2024,SUC240074,Seguridad hídrica con sismoléctrica y ML,12,129990.0,FICYT
+2024,SUC240188,Plataforma de bienestar laboral,12,102307.0,DPS
+2024,SUC240157,Red de monitoreo ambiental integral IoT + satelital,12,129992.0,FICYT
+2024,SUC240015,Proteínas funcionales mediante cultivos vegetales,12,129720.0,DPS
+2024,SUC240185,Asesor Virtual de Mantenimiento 2.0,12,130000.0,FICYT
+2024,SUC240208,Optimización hídrica y de transporte mineral,12,96024.0,FICYT
+2024,SUC240041,Prototipo de tratamiento de aguas con membranas recicladas,12,130000.0,FICYT
+2024,SUC240122,Cuantificador de pérdidas en plantas fotovoltaicas,12,129747.0,FICYT
+2024,SUC240145,Sistema portable de análisis de movimiento,12,129460.0,FICYT
+2024,SUC240196,Nuevos ingredientes probióticos,12,119700.0,FICYT
+2024,SUC240121,IA para enfermedades genéticas,12,129976.0,FICYT
+2024,SUC240133,Escalamiento de Algafex,12,130000.0,FICYT
+2024,SUC240171,Simulador inmersivo para licencia A5,12,112806.0,FICYT
+2024,SUC240019,Quempin: transición energética,12,129994.0,FICYT
+2024,SUC240001,Tribometría de nanolubricantes,12,67523.0,FICYT
+2024,SUC240221,TOMOS: estaciones sísmicas inteligentes,12,128010.0,FICYT
+2024,SUC240031,AIQLIM: adaptación agrícola al cambio climático,12,129850.0,FICYT
+2024,SUC240048,AMIRA: IA para decisiones de inversión,12,130000.0,FICYT
+2024,SUC240058,CANDEL Medical: tele-rehabilitación,12,129968.0,FICYT
+2024,SUC240068,Biosuplemento antioxidante avícola,12,129999.0,FICYT
+2024,SUC240014,MOV: banda sensorial sonar,12,116999.0,FICYT
+2024,SUC240104,Fotocatalizador para tratamiento de aguas grises,12,130000.0,FICYT
+2024,SUC240163,Bioestimulante microbiótico acuícola,12,129280.0,FICYT
+2024,SUC240056,Control de tenacibaculosis,12,129994.0,FICYT
+2024,SUC240130,Sistema integral de reutilización de aguas grises,12,130000.0,FICYT
+2024,SUC240181,ShotCue: detección acústica de disparos,12,116560.0,FICYT
+2024,SUC240011,Producción de foil de cobre,12,117608.0,FICYT
+2024,SUC240042,Control de nematodos en frutilla,12,127700.0,FICYT
+2024,SUC240112,Simulador in vitro para MAV,12,129700.0,FICYT
+2024,SUC240139,Proceso productivo LEBAC,12,130000.0,FICYT
+2024,SUC240180,LectoEvaluador,12,128584.0,FICYT
+2024,SUC240239,Eliminación de tatuajes,12,117000.0,FICYT
+2024,SUC240025,Biomateriales por microondas,12,130000.0,FICYT
+2024,SUC240082,Nanofibras lignocelulósicas,12,129775.0,FICYT
+2024,SUC240165,Máfico: extrusión para impresión 3D,12,130000.0,FICYT
+2024,SUC240065,Monitoreo robótico agrícola,12,130000.0,FICYT
+2024,SUC240038,Synth-Prot2: biocontrolador para PLRV,12,129961.0,FICYT
+2024,SUC240020,Manejo agroforestal con IA + IoT,12,130000.0,FICYT
+2024,SUC240111,Fosas sépticas con descarga autónoma,12,130000.0,FICYT
+2024,SUC240229,Algal Omega Plus,12,130000.0,FICYT
+2024,SUC240245,Materiales biocompuestos para fachadas,12,129999.0,FICYT
+2024,SUC240022,Procesamiento fotogramétrico VR,12,113360.0,FICYT
+2024,SUC240027,ANDES OBC para satélites,12,129956.0,FICYT
+2024,SUC240144,Producción semicontinua de péptidos antimicrobianos,12,129290.0,FICYT
+2024,SUC240150,Aceleración deep learning para magnetotelúrica,12,85406.0,FICYT
+2024,SUC240215,Nanoaditivo metálico para tableros OSB,12,129649.0,FICYT
+2024,SUC240045,DS-RNA como bioplaguicida,12,129990.0,FICYT
+2024,SUC240057,Crianza de moscas polinizadoras,12,130000.0,FICYT
+2024,SUC240069,Pavimentos CAPH,12,113200.0,DPS
+2024,SUC240005,Gollaborate: advertencia de riesgos en entornos confinados,12,130000.0,FICYT
+2024,SUC240159,Escalamiento de biofungicida Biosupra,12,104660.0,FICYT
+2024,SUC240004,Diagnóstico veterinario por qPCR,12,128418.0,FICYT
+2024,SUC240072,Adyuvante QS-21 mejorado,12,129749.0,FICYT
+2024,SUC240080,ZEMAQ: conversión modular de maquinaria,12,130000.0,FICYT
+2024,SUC240101,Plataforma de análisis de interacción en RRSS,12,129836.0,FICYT
+2024,SUC240129,Fibrosis-Arrest: herramienta terapéutica,12,130000.0,FICYT
+2024,SUC240166,Evaluación formativa con IA,12,129665.0,FICYT
+2024,SUC240232,Resixtec: construcción modular con NFU,12,130000.0,FICYT
+2024,SUC240075,Modelos hidrodinámicos para emergencias marítimas,12,114100.0,FICYT
+2024,SUC240103,Fluggy Forte: suplemento inmunoprotector H5N1,12,110050.0,FICYT
+2024,SUC240158,Estación IoT modular (Aysén),12,122777.0,FICYT
+2024,SUC240047,IORVM: reverse vending con IA,12,130000.0,FICYT
+2024,SUC240096,ANNY: solución AR + IA para discapacidad visual,12,126880.0,FICYT
+2024,SUC240143,EazzyLearn: potenciador cognitivo,12,130000.0,FICYT
+2024,SUC240235,EVINK: gestión energética inteligente,12,115050.0,FICYT
+2024,SUC240243,APTIDA: mantenimiento predictivo,12,129927.0,FICYT
+2024,SUC240187,AIJourney: modelo de madurez en IA,12,129999.0,FICYT
+2024,SUC240204,T-Phite: ánodo para baterías de sodio desde NFU,12,129232.0,FICYT
+2025,SUC250092,SageHub: apoyo emocional basado en IA,12,129975.0,FICYT
+2025,SUC250047,Plataforma de optimización de inventario para retail con IA,12,130000.0,DPS
+2025,SUC250031,DIAGNOVIT: diagnóstico molecular veterinario,12,129970.0,FICYT
+2025,SUC250006,Sistemática inteligente para optimización solar (PV Clarity),12,130000.0,DPS
+2025,SUC250115,Producción sostenible de biopolímeros para industria alimentaria,12,129800.0,DPS
+2025,SUC250083,OceanGuard: predicción temprana de blooms algales,12,129600.0,FICYT
+2025,SUC250014,Nanocoating para extender vida útil de frutas,12,129965.0,FICYT
+2025,SUC250100,Modelos predictivos para productividad minera,12,130000.0,DPS
+2025,SUC250052,CleanCrop: sistema para remover pesticidas en alimentos,12,128804.0,FICYT
+2025,SUC250073,Biotecnología para aumento de captura de carbono en suelos,12,129998.0,FICYT
+2025,SUC250010,Sistema portátil de evaluación de riesgo cardiovascular,12,129000.0,FICYT
+2025,SUC250009,Robot modular para inspección de espacios confinados,12,127000.0,DPS
+2025,SUC250048,OptiSeed: germinación dirigida mediante sensores e IA,12,130000.0,FICYT
+2025,SUC250080,Sustituto sostenible de fertilizantes nitrogenados,12,129499.0,DPS
+2025,SUC250039,Analytics para detección de fugas en distribución de agua potable,12,128700.0,FICYT
+2025,SUC250053,Biopellets desde residuos agroindustriales,12,130000.0,DPS
+2025,SUC250071,DeepVision: inspección industrial autónoma,12,130000.0,FICYT
+2025,SUC250089,Desarrollo de vehículo aéreo solar para monitoreo ambiental,12,130000.0,DPS
+2025,SUC250085,Nuevos ingredientes antioxidantes desde microalgas,12,129600.0,DPS
+2025,SUC250069,Proceso biológico para degradación de contaminantes emergentes,12,129880.0,DPS
+2025,SUC250113,Predictivo de rendimiento psicomotor para conductores,12,129960.0,FICYT
+2025,SUC250043,Control de enfermedades en salmónidos mediante péptidos antimicrobianos,12,130000.0,FICYT
+2025,SUC250103,Optimización de molienda minera mediante visión artificial,12,130000.0,DPS
+2025,SUC250057,Purificación sostenible de aguas grises en zonas rurales,12,129950.0,FICYT
+2025,SUC250106,SmartPork: analítica para bienestar animal porcino,12,129700.0,DPS
+2025,SUC250049,Detección temprana de Xylella fastidiosa,12,130000.0,DPS
+2025,SUC250061,Generación de biocombustibles mediante co-fermentación microbiana,12,129876.0,FICYT
+2025,SUC250017,Machine learning para pronóstico de demanda eléctrica,12,130000.0,DPS
+2025,SUC250058,Optimización de cadenas logísticas portuarias,12,129999.0,DPS
+2025,SUC250045,Rescate y valorización de nutrientes en efluentes agroindustrial,12,128000.0,DPS
+2025,SUC250044,Sistema portátil de análisis para enfermedades respiratorias,12,129920.0,FICYT
+2025,SUC250055,Sistema de apoyo clínico con modelos multimodales,12,129480.0,FICYT
+2025,SUC250046,Monitoreo forestal desde satélite + IoT,12,130000.0,FICYT
+2025,SUC250041,Optimización del cultivo de berries mediante sensores,12,130000.0,DPS
+2025,SUC250060,Tecnología para recuperación de minerales ultrafinos,12,130000.0,DPS
+2025,SUC250066,Sistema de terapia digital personalizada,12,129912.0,FICYT
+2025,SUC250110,Producción de bioadhesivos industriales,12,128500.0,FICYT
+2025,SUC250011,Simulador de incendios forestales con aprendizaje profundo,12,130000.0,DPS
+2025,SUC250027,Captura de CO₂ con filtros absorbentes avanzados,12,129950.0,DPS
+2025,SUC250087,Plataforma integrada de gestión agrícola,12,130000.0,DPS
+2025,SUC250012,Nuevos procesos para síntesis de nanomateriales,12,129000.0,FICYT
+2025,SUC250064,Sistema predictivo para estabilidad de taludes,12,130000.0,FICYT
+2025,SUC250029,Tratamiento continuo de residuos plásticos mixtos,12,129700.0,FICYT
+2025,SUC250067,Diagnóstico genético de enfermedades raras,12,130000.0,DPS
+2025,SUC250076,Sistema para evaluar calidad en procesos de soldadura,12,129520.0,DPS
+2025,SUC250082,Biorefinería de residuos pesqueros,12,130000.0,FICYT
+2025,SUC250034,Validación de plataforma educativa STEAM con IA,12,129930.0,FICYT
+2025,SUC250081,Trazabilidad completa para industria de reciclaje,12,130000.0,DPS
+2025,SUC250098,OptiTraffic: movilidad urbana basada en predicción,12,129999.0,FICYT
+2025,SUC250056,Bioinsumo para estimular resistencia vegetal,12,129750.0,FICYT
+2025,SUC250091,Predictivo para riegos de precisión,12,129900.0,DPS
+2025,SUC250084,Vehículo autónomo para inspecciones industriales,12,130000.0,FICYT
+2025,SUC250096,Sistema para clasificación de uva en vendimia,12,128900.0,DPS
+2025,SUC250016,Bioadhesivo para construcción sustentable,12,129650.0,FICYT
+2025,SUC250042,Solución integrada para predicción de procesos metalúrgicos,12,130000.0,DPS
+2025,SUC250094,Optimización de fermentaciones para la industria alimentaria,12,129100.0,FICYT
+2025,SUC250070,Control avanzado de ventilación en minería subterránea,12,130000.0,DPS
+2025,SUC250108,Modelo de riesgo crediticio con IA explicable,12,129970.0,DPS
+2025,SUC250036,Monitoreo de biodiversidad en ríos con visión artificial,12,129620.0,FICYT
+2025,SUC250090,Estimación de emisiones industriales con sensores remotos,12,129700.0,FICYT
+2025,SUC250003,Recuperación de nutrientes desde aguas residuales,12,129900.0,DPS
+2025,SUC250078,Nuevos materiales para construcción sostenible,12,130000.0,DPS
+2025,SUC250088,Plataforma de simulación económica para pymes,12,129950.0,FICYT
+2025,SUC250040,Detector óptico portátil para análisis alimentario,12,129500.0,DPS
+2025,SUC250079,Sistema automatizado de potabilización en comunidades rurales,12,130000.0,FICYT
+2025,SUC250107,Trazabilidad genética para industria pecuaria,12,129200.0,FICYT
+2025,SUC250033,Mejoramiento de eficiencia en conminución minera,12,130000.0,DPS
+2025,SUC250038,Biodegradación acelerada de polietileno,12,129960.0,DPS
+2025,SUC250074,Inteligencia artificial para selección de embriones bovinos,12,130000.0,FICYT
+2025,SUC250001,IA ambiental para alertas tempranas de contaminación,12,129880.0,DPS
+2025,SUC250086,Sistema de evaluación neuromotora para educación especial,12,129300.0,FICYT
+2025,SUC250109,Sensores ópticos para monitoreo de salud vegetal,12,130000.0,DPS
+2025,SUC250072,Optimización integral de riego tecnificado,12,129850.0,FICYT
+2025,SUC250101,Analítica para control de calidad de concreto,12,129750.0,DPS
+2025,SUC250024,Generación de biogás avanzado desde residuos agropecuarios,12,130000.0,DPS
+2025,SUC250105,Sistema para caracterización de minerales en línea,12,129480.0,FICYT
+2025,SUC250018,Optimización del secado de biomasa,12,129000.0,FICYT
+2025,SUC250020,Diseño de microreactores para síntesis farmacéutica,12,129400.0,DPS
+2025,SUC250099,Sistema optoelectrónico para identificación de parásitos,12,129700.0,DPS
+2025,SUC250008,Nuevos promotores genéticos para cultivos agrícolas,12,130000.0,DPS
+2025,SUC250026,Estimación de daño en infraestructura crítica,12,129950.0,FICYT

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Treemap Startup Ciencia</title>
+    <style>
+        :root {
+            font-family: "Inter", "Space Grotesk", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+            color: #0f172a;
+            background-color: #f5f5ff;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: radial-gradient(circle at top right, #f2f4ff 0%, #ffffff 55%, #fdf6f0 100%);
+            color: inherit;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 48px 32px 64px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .chart-wrapper {
+            border: 1px solid #e2e8f0;
+            border-radius: 28px;
+            padding: 32px;
+            background: #ffffff;
+            box-shadow: 0 30px 45px rgba(15, 23, 42, 0.12);
+        }
+
+        #container {
+            height: 620px;
+            min-height: 520px;
+        }
+
+        .chart-note {
+            font-size: 0.78rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #475569;
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            main {
+                padding: 32px 20px 48px;
+            }
+
+            .chart-wrapper {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section class="chart-wrapper">
+            <div id="container" role="img" aria-label="Treemap montos Startup Ciencia"></div>
+        </section>
+        <p class="chart-note">Fuente: Observa dataset Startup Ciencia 2021-2025 (montos en millones de CLP).</p>
+    </main>
+
+    <script src="https://code.highcharts.com/highcharts.js"></script>
+    <script src="https://code.highcharts.com/modules/treemap.js"></script>
+    <script src="https://code.highcharts.com/modules/accessibility.js"></script>
+    <script src="./treemap_data.js"></script>
+    <script>
+        (function () {
+            if (!window.TREEMAP_DATA) {
+                console.error('TREEMAP_DATA no está disponible.');
+                return;
+            }
+
+            Highcharts.setOptions({
+                lang: {
+                    decimalPoint: ',',
+                    thousandsSep: '.',
+                    drillUpText: 'Volver a {series.name}'
+                }
+            });
+
+            const formatMillions = (value) => Highcharts.numberFormat(value, 0, ',', '.');
+
+            const YEAR_COLORS = {
+                '2021': '#f1a266',
+                '2022': '#c197ff',
+                '2023': '#3fd2b9',
+                '2024': '#9ba0ff',
+                '2025': '#f27472'
+            };
+
+            const enrichWithPalette = (data) => data.map((point) => {
+                const enriched = { ...point };
+                let yearKey = null;
+
+                if (enriched.custom && enriched.custom.year) {
+                    yearKey = String(enriched.custom.year);
+                } else if (typeof enriched.name === 'string' && enriched.name.startsWith('Año ')) {
+                    yearKey = enriched.name.replace('Año ', '');
+                }
+
+                const baseColor = yearKey ? YEAR_COLORS[yearKey] : null;
+
+                if (!baseColor) {
+                    return enriched;
+                }
+
+                if (enriched.id && enriched.id.startsWith('year-')) {
+                    enriched.color = baseColor;
+                    return enriched;
+                }
+
+                const brighten = enriched.custom && enriched.custom.project_code ? 0.35 : 0.15;
+                enriched.color = Highcharts.color(baseColor).brighten(brighten).get();
+                return enriched;
+            });
+
+            const treemapData = enrichWithPalette(window.TREEMAP_DATA);
+
+            Highcharts.chart('container', {
+                chart: {
+                    styledMode: false,
+                    backgroundColor: 'transparent'
+                },
+                title: {
+                    text: 'Montos adjudicados en Startup Ciencia (M$ CLP)',
+                    align: 'left'
+                },
+                subtitle: {
+                    text: 'Interactúa con el gráfico para recorrer año → fuente de financiamiento → proyecto',
+                    align: 'left'
+                },
+                credits: {
+                    enabled: false
+                },
+                tooltip: {
+                    useHTML: true,
+                    formatter: function () {
+                        const point = this.point;
+                        const custom = point.custom || {};
+
+                        if (!custom.project_code) {
+                            return false;
+                        }
+
+                        return `
+                            <strong>${point.name}</strong><br/>
+                            Año: ${custom.year}<br/>
+                            Fuente: ${custom.funding_source || 'No especificada'}<br/>
+                            Monto solicitado: <b>${formatMillions(custom.amount_mclp)} M$</b>
+                        `;
+                    }
+                },
+                series: [{
+                    type: 'treemap',
+                    name: 'Montos adjudicados',
+                    data: treemapData,
+                    allowTraversingTree: true,
+                    alternateStartingDirection: true,
+                    nodeSizeBy: 'leaf',
+                    borderRadius: 3,
+                    borderWidth: 1,
+                    animationLimit: 500,
+                    levels: [{
+                        level: 1,
+                        layoutAlgorithm: 'sliceAndDice',
+                        groupPadding: 6,
+                        dataLabels: {
+                            enabled: true,
+                            formatter: function () {
+                                return this.point.name.replace('Año ', '');
+                            },
+                            style: {
+                                fontSize: '1rem',
+                                fontWeight: '600',
+                                textTransform: 'uppercase',
+                                textOutline: 'none'
+                            }
+                        }
+                    }, {
+                        level: 2,
+                        borderWidth: 1,
+                        dataLabels: {
+                            enabled: true,
+                            inside: false,
+                            style: {
+                                fontSize: '0.7rem',
+                                textOutline: 'none'
+                            },
+                            formatter: function () {
+                                if (this.point.name === 'Unknown') {
+                                    return '';
+                                }
+                                return `${this.point.name}<br/>${formatMillions(this.point.value)} M$`;
+                            }
+                        }
+                    }, {
+                        level: 3,
+                        dataLabels: {
+                            enabled: false
+                        }
+                    }],
+                    dataLabels: {
+                        style: {
+                            textOutline: 'none'
+                        }
+                    }
+                }]
+            });
+        })();
+    </script>
+</body>
+</html>

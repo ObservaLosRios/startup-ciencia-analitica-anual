@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Número de proyectos por año</title>
+    <style>
+        :root {
+            font-family: "Inter", "Space Grotesk", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #f6f8ff;
+            color: #0f172a;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: radial-gradient(circle at top right, #eef0ff 0%, #ffffff 60%);
+        }
+
+        main {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 56px 24px 72px;
+        }
+
+        .chart-wrapper {
+            background: #ffffff;
+            border-radius: 28px;
+            padding: 32px;
+            box-shadow: 0 25px 35px rgba(15, 23, 42, 0.12);
+            border: 1px solid #e2e8f0;
+        }
+
+        #container {
+            height: 420px;
+        }
+
+        @media (max-width: 768px) {
+            .chart-wrapper {
+                padding: 24px;
+            }
+
+            #container {
+                height: 360px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section class="chart-wrapper">
+            <div id="container" role="img" aria-label="Número de proyectos por año"></div>
+        </section>
+    </main>
+
+    <script src="https://code.highcharts.com/highcharts.js"></script>
+    <script>
+        Highcharts.setOptions({
+            lang: {
+                decimalPoint: ',',
+                thousandsSep: '.',
+                contextButtonTitle: 'Exportar gráfico'
+            }
+        });
+
+        const PROJECTS_BY_YEAR = [
+            { name: '2021', y: 45 },
+            { name: '2022', y: 64 },
+            { name: '2023', y: 65 },
+            { name: '2024', y: 85 },
+            { name: '2025', y: 81 }
+        ];
+
+        Highcharts.chart('container', {
+            chart: {
+                type: 'column'
+            },
+            title: {
+                text: 'Número de proyectos por año'
+            },
+            subtitle: {
+                text: 'Fuente: Observa dataset Startup Ciencia 2021-2025'
+            },
+            xAxis: {
+                type: 'category',
+                title: {
+                    text: 'Año'
+                }
+            },
+            yAxis: {
+                allowDecimals: false,
+                min: 0,
+                title: {
+                    text: 'Cantidad de proyectos'
+                }
+            },
+            tooltip: {
+                pointFormat: '<b>{point.y}</b> proyectos'
+            },
+            legend: {
+                enabled: false
+            },
+            credits: {
+                enabled: false
+            },
+            plotOptions: {
+                column: {
+                    borderRadius: 6,
+                    dataLabels: {
+                        enabled: true,
+                        formatter: function () {
+                            return Highcharts.numberFormat(this.y, 0, ',', '.');
+                        }
+                    }
+                }
+            },
+            series: [{
+                name: 'Proyectos',
+                colorByPoint: true,
+                data: PROJECTS_BY_YEAR
+            }]
+        });
+    </script>
+</body>
+</html>
