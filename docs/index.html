@@ -47,7 +47,6 @@
             <div class="chart-wrapper">
                 <div id="chart-treemap" role="img" aria-label="Treemap montos Startup Ciencia" style="height: 620px;"></div>
             </div>
-            <p class="chart-note">Fuente: Observa dataset Startup Ciencia 2021-2025 · Montos en millones de CLP</p>
         </section>
     </div>
 
@@ -83,7 +82,13 @@
             Highcharts.chart('chart-proyectos', {
                 chart: { type: 'column', backgroundColor: 'transparent' },
                 title: { text: 'Número de proyectos por año' },
-                subtitle: { text: 'Fuente: Observa dataset Startup Ciencia 2021-2025' },
+                subtitle: { text: null },
+                caption: {
+                    useHTML: true,
+                    align: 'left',
+                    verticalAlign: 'bottom',
+                    text: '<span class="chart-meta">Fuente: Observa dataset Startup Ciencia 2021-2025</span>'
+                },
                 xAxis: { type: 'category', title: { text: 'Año' } },
                 yAxis: { allowDecimals: false, min: 0, title: { text: 'Cantidad de proyectos' } },
                 tooltip: { pointFormat: '<b>{point.y}</b> proyectos' },
@@ -115,7 +120,13 @@
             Highcharts.chart('chart-montos', {
                 chart: { backgroundColor: 'transparent' },
                 title: { text: 'Monto promedio solicitado por año', align: 'left' },
-                subtitle: { text: 'Fuente: Observa dataset Startup Ciencia 2021-2025', align: 'left' },
+                subtitle: { text: null },
+                caption: {
+                    useHTML: true,
+                    align: 'left',
+                    verticalAlign: 'bottom',
+                    text: '<span class="chart-meta">Fuente: Observa dataset Startup Ciencia 2021-2025 · Montos en millones de CLP</span>'
+                },
                 yAxis: { title: { text: 'Monto promedio (M$ CLP)' } },
                 xAxis: {
                     categories: ['2021', '2022', '2023', '2024', '2025'],
@@ -193,7 +204,17 @@
                 Highcharts.chart('chart-treemap', {
                     chart: { styledMode: false, backgroundColor: 'transparent' },
                     title: { text: 'Montos adjudicados en Startup Ciencia (M$ CLP)', align: 'left' },
-                    subtitle: { text: 'Interactúa para navegar por año → fuente → proyecto', align: 'left' },
+                    subtitle: {
+                        useHTML: true,
+                        align: 'left',
+                        text: 'Interactúa para navegar por año → fuente → proyecto'
+                    },
+                    caption: {
+                        useHTML: true,
+                        align: 'left',
+                        verticalAlign: 'bottom',
+                        text: '<span class="chart-meta">Fuente: Observa dataset Startup Ciencia 2021-2025 · Montos en millones de CLP · FICYT (Fondo de Innovación, Ciencia y Tecnología) · DPS (Programa Desarrollo Productivo Sostenible)</span>'
+                    },
                     credits: { enabled: false },
                     tooltip: {
                         useHTML: true,

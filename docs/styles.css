@@ -155,6 +155,15 @@ body {
     text-align: center;
 }
 
+.chart-meta {
+    display: block;
+    margin-top: 6px;
+    font-size: 0.85rem;
+    letter-spacing: normal;
+    text-transform: none;
+    color: #475569;
+}
+
 .chart-title {
     font-size: 18px;
     font-weight: normal;

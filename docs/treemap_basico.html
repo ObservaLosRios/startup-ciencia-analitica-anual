@@ -48,6 +48,15 @@
             margin: 0;
         }
 
+        .chart-meta {
+            display: block;
+            margin-top: 6px;
+            font-size: 0.85rem;
+            letter-spacing: normal;
+            text-transform: none;
+            color: #475569;
+        }
+
         @media (max-width: 768px) {
             main {
                 padding: 32px 20px 48px;
@@ -64,7 +73,6 @@
         <section class="chart-wrapper">
             <div id="container" role="img" aria-label="Treemap montos Startup Ciencia"></div>
         </section>
-        <p class="chart-note">Fuente: Observa dataset Startup Ciencia 2021-2025 (montos en millones de CLP).</p>
     </main>
 
     <script src="https://code.highcharts.com/highcharts.js"></script>
@@ -134,8 +142,15 @@
                     align: 'left'
                 },
                 subtitle: {
-                    text: 'Interactúa con el gráfico para recorrer año → fuente de financiamiento → proyecto',
-                    align: 'left'
+                    useHTML: true,
+                    align: 'left',
+                    text: 'Interactúa con el gráfico para recorrer año → fuente de financiamiento → proyecto'
+                },
+                caption: {
+                    useHTML: true,
+                    align: 'left',
+                    verticalAlign: 'bottom',
+                    text: '<span class="chart-meta">Fuente: Observa dataset Startup Ciencia 2021-2025 (montos en millones de CLP) · FICYT (Fondo de Innovación, Ciencia y Tecnología) · DPS (Programa Desarrollo Productivo Sostenible)</span>'
                 },
                 credits: {
                     enabled: false
